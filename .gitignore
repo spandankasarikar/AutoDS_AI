@@ -1,5 +1,6 @@
 # Virtual environment
 venv/
+.venv/
 
 # Secret API keys
 .env
@@ -7,3 +8,9 @@ venv/
 # Python cache files
 __pycache__/
 *.pyc
+
+# VS Code settings
+.vscode/
+
+# Testing cache
+.pytest_cache/
